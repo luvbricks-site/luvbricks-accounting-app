@@ -1,0 +1,58 @@
+/* src/App.css */
+
+.layout-root {
+  min-height: 100vh;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  background: #f3f4f6;
+}
+
+.layout-header {
+  background: #111827;
+  color: #f9fafb;
+  padding: 0.75rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.layout-header h1 {
+  font-size: 1.2rem;
+  margin: 0 0 0.5rem 0;
+}
+
+.layout-nav {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.nav-link {
+  color: #e5e7eb;
+  text-decoration: none;
+  font-size: 0.9rem;
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+  border: 1px solid transparent;
+}
+
+.nav-link:hover {
+  background: #1f2937;
+}
+
+.nav-link-active {
+  background: #f59e0b;
+  color: #111827;
+  border-color: #fbbf24;
+}
+
+.layout-main {
+  max-width: 1100px;
+  margin: 1.5rem auto;
+  padding: 1rem 1.5rem;
+  background: white;
+  border-radius: 0.5rem;
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.1);
+}
+
